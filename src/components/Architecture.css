@@ -1,0 +1,74 @@
+/* ── ARCHITECTURE SAAS ── */
+.arch {
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.arch-flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 80px;
+  position: relative;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.arch-node {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 260px;
+  position: relative;
+  z-index: 2;
+}
+
+.arch-node--center {
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+}
+
+.arch-node__icon {
+  width: 64px;
+  height: 64px;
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-cyan);
+  margin-bottom: 20px;
+  border: 1px solid var(--border-subtle);
+}
+
+.arch-node h4 {
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.arch-node p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* ── LINKS ── */
+.arch-link {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+@media (max-width: 992px) {
+  .arch-flow { flex-direction: column; gap: 40px; }
+  .arch-link { transform: rotate(90deg); margin: -20px 0; }
+}
